@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.db
+*.sqlite3
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+# Biometric data, evidence and model weights never go in version control
+data/raw/*
+data/processed/*
+data/registered_faces/*
+models/**/*.pt
+models/**/*.tflite
+models/**/*.task
+models/**/*.h5
+!**/.gitkeep
+!data/README.md
